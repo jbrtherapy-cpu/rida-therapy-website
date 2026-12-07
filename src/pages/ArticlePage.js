@@ -28,6 +28,13 @@ function ArticlePage() {
         <div className="article-content">
           <h1>{article.title}</h1>
           {article.content}
+          <aside className="related-reading" aria-labelledby="next-step">
+            <h2 id="next-step">Would you like to talk it through?</h2>
+            {['foundations-of-a-stronger-relationship', 'how-to-rebuild-trust-after-conflict', 'emotional-safety-in-islamic-marriage'].includes(slug) && (
+              <p><Link to="/services/relationship-counselling">Learn about couples counselling</Link></p>
+            )}
+            <Link to="/#contact" className="cta-button">Request a free 15-minute consultation</Link>
+          </aside>
         </div>
         <div className="back-link-container">
           <Link to="/advice-hub" className="back-link">← Back to Advice Hub</Link>

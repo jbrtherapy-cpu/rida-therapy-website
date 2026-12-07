@@ -218,3 +218,35 @@ section h2 {
   color: var(--primary-color);
   margin-top: 15px;
 }
+/* Keep linked sections clear of the sticky navigation. */
+#contact, #about, #services {
+  scroll-margin-top: 6rem;
+}
+
+.related-reading {
+  margin-block: 2rem;
+}
+
+.form-hint {
+  margin: 0 0 .75rem;
+  color: #405049;
+  font-size: .9rem;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding-block: 3.5rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2rem, 7vw, 2.65rem);
+  }
+
+  .article-page .article-content, .service-page .service-content, .contact .contact-form {
+    padding: 1.25rem;
+  }
+
+  .article-page .article-content h1, .service-page .service-content h1 {
+    font-size: clamp(1.65rem, 6vw, 2.1rem);
+  }
+}

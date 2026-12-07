@@ -28,6 +28,17 @@ function ServicePage() {
         <div className="service-content">
           <h1>{service.title}</h1>
           {service.content}
+          {slug === 'relationship-counselling' && (
+            <aside className="related-reading" aria-labelledby="related-heading">
+              <h2 id="related-heading">Further reading</h2>
+              <ul>
+                <li><Link to="/advice-hub/foundations-of-a-stronger-relationship">Foundations of a Stronger Relationship</Link></li>
+                <li><Link to="/advice-hub/how-to-rebuild-trust-after-conflict">How to Rebuild Trust After Conflict</Link></li>
+                <li><Link to="/advice-hub/emotional-safety-in-islamic-marriage">Emotional Safety in Islamic Marriage</Link> (an optional faith-based perspective)</li>
+              </ul>
+            </aside>
+          )}
+          <Link to="/#contact" className="cta-button">Request a free 15-minute consultation</Link>
         </div>
         <div className="back-link-container">
           <Link to="/" className="back-link">← Back to Home</Link>

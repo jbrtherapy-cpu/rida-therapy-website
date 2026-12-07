@@ -15,7 +15,7 @@ function Footer() {
           <h3>Contact Me</h3>
           <p>
             {/* --- UPDATE THESE DETAILS --- */}
-            <strong>Phone:</strong> <a href="tel:+447823663208">+44 0782 366 3208</a>
+            <strong>Phone:</strong> <a href="tel:+447823663208">07823 663208</a>
             <br />
             <strong>Email:</strong> <a href="mailto:jbrtherapy@gmail.com">jbrtherapy@gmail.com</a>
           </p>
