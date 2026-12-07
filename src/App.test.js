@@ -41,6 +41,8 @@ test('menu button exposes its state and closes after navigation', () => {
   render(<App />);
   fireEvent.click(screen.getByRole('button', { name: /open menu/i }));
   expect(screen.getByRole('button', { name: /close menu/i })).toHaveAttribute('aria-expanded', 'true');
+  const menu = screen.getByRole('navigation');
+  expect(menu.querySelector('a[href="/30-minute-counselling"]')).toHaveTextContent('30-minute counselling');
   fireEvent.click(screen.getAllByRole('link', { name: 'Advice Hub' })[0]);
   expect(screen.getByRole('button', { name: /open menu/i })).toHaveAttribute('aria-expanded', 'false');
 });
