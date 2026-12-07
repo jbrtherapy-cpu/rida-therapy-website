@@ -6,16 +6,21 @@ function Services() {
   return (
     <section id="services">
       <div className="container">
-        <h2>How I Can Help</h2>
+        <div className="section-intro">
+          <p className="eyebrow">FIND THE RIGHT SUPPORT</p>
+          <h2>How I can help</h2>
+          <p>Start with what brings you here. We can talk through which kind of support feels right for you.</p>
+        </div>
         <div className="services-grid">
           
           {/* 2. MAP OVER THE DATA TO CREATE THE CARDS */}
-          {serviceData.map((service) => (
+          {serviceData.map((service, index) => (
             <Link to={`/services/${service.slug}`} key={service.slug} className="service-card-link">
               <div className="service-card">
+                <span className="service-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
                 <h3>{service.title}</h3>
                 <p>{service.summary}</p>
-                <span>Read More ▸</span> {/* 3. ADD A "READ MORE" PROMPT */}
+                <span className="card-action">Learn more <span aria-hidden="true">↗</span></span> {/* 3. ADD A "READ MORE" PROMPT */}
               </div>
             </Link>
           ))}

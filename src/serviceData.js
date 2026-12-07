@@ -9,10 +9,10 @@ export const serviceData = [
   {
     slug: 'counselling-psychotherapy',
     title: 'Counselling & Psychotherapy',
-    summary: 'A generic overview of what I can offer for all people, providing a safe, non-judgmental space to explore your thoughts and feelings.',
+    summary: 'One-to-one counselling for when you feel stuck, overwhelmed or want to understand yourself better.',
     content: (
       <>
-        <p>Counselling and psychotherapy offer a confidential and supportive space for you to talk about issues and concerns that you are facing in your life. As a BACP accredited therapist, I am here to listen without judgment and to help you find new ways to approach your challenges.</p>
+        <p>Counselling and psychotherapy offer a confidential and supportive space for you to talk about issues and concerns that you are facing in your life. As a Registered Member of BACP (MBACP), I am here to listen without judgment and to help you find new ways to approach your challenges.</p>
         
         <h3>How It Works</h3>
         <p>Our sessions are a collaborative process. We'll work together to understand your unique situation. Whether you're feeling stuck, facing a difficult decision, or simply want to understand yourself better, therapy can provide the clarity you need.</p>
@@ -90,7 +90,7 @@ export const serviceData = [
         <p>For the individual navigating the delicate balance of two worlds. If you're struggling with the weight of family expectations, feeling invalidated, or processing generational trauma, this is a safe space to find your own voice, build your self-worth, and set boundaries without guilt.</p>
         
         <h3>How It Works</h3>
-        <p>(Add more detail here about your approach to these specific issues...)</p>
+        <p>We can talk through the expectations that feel hardest to navigate, what matters to you, and how you might set boundaries that fit your values.</p>
       </>
     )
   },
@@ -103,7 +103,7 @@ export const serviceData = [
         <p>For the couple facing cultural and family conflicts. We can address the challenges of over-involved in-laws and differing cultural values. Learn to communicate better, support each other, and work as a team to build a relationship that honours both your partnership and your families.</p>
         
         <h3>How It Works</h3>
-        <p>(Add more detail here... This can focus more on the family/cultural conflict aspect, while the other "Relationship Counselling" service is more for the couple's internal dynamic.)</p>
+        <p>We can look together at how family expectations affect decisions, boundaries and everyday life, and work on ways to talk about these pressures without losing sight of what matters to each of you.</p>
       </>
     )
   },
