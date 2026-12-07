@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/30-minute-counselling", "destination": "/30-minute-counselling/index.html" }
+  ]
+}
