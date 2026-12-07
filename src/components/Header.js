@@ -15,10 +15,13 @@ function Header() {
   return (
     <header className="app-header">
       <div className="container header-content">
-        <Link to="/" className="logo">Rida Therapy</Link>
+        <Link to="/" className="logo" onClick={() => setIsMenuOpen(false)}>
+          <span className="brand-mark" aria-hidden="true">✧</span>
+          <span>Rida Therapy</span>
+        </Link>
 
         <button className="hamburger" onClick={toggleMenu} aria-label={isMenuOpen ? "Close menu" : "Open menu"} aria-expanded={isMenuOpen} aria-controls="site-navigation">
-          ☰
+          <span aria-hidden="true" className="menu-icon"><i /><i /><i /></span>
         </button>
 
         <nav id="site-navigation" className={isMenuOpen ? "nav-links open" : "nav-links"}>
