@@ -123,3 +123,21 @@ section h2 { margin: 0 0 .65em; font-size: clamp(1.9rem, 4vw, 3.2rem); color: va
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+.short-session-callout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .8rem 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 1.35rem;
+  padding: clamp(1.15rem, 3vw, 1.8rem);
+  background: #e8edf2;
+  color: #233549;
+  border: 1px solid #cbd7e0;
+  border-radius: 1rem;
+}
+.short-session-callout h3 { margin: 0 0 .35rem; font-size: clamp(1.25rem, 2.5vw, 1.65rem); }
+.short-session-callout p { margin: 0; }
+.short-session-callout .cta-button { background: #233549; }
+.short-session-callout .cta-button:hover { background: #3a4f68; }

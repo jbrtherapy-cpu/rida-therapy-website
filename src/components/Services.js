@@ -26,6 +26,13 @@ function Services() {
           ))}
 
         </div>
+        <aside className="short-session-callout" aria-labelledby="short-session-title">
+          <div>
+            <h3 id="short-session-title">30-minute online counselling</h3>
+            <p>One thing on your mind? A half-hour to talk it through. £20 per session.</p>
+          </div>
+          <a className="cta-button" href="/30-minute-counselling">Explore 30-minute counselling</a>
+        </aside>
       </div>
     </section>
   );

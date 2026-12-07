@@ -12,6 +12,7 @@ test('homepage shows services, optional faith integration and a consultation lin
   expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Individual and couples counselling in Oldham and Manchester');
   expect(screen.getByText(/people of all faiths and backgrounds/i)).toBeInTheDocument();
   expect(screen.getByText(/registered member of bacp/i)).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: /explore 30-minute counselling/i })).toHaveAttribute('href', '/30-minute-counselling');
   expect(screen.getByRole('link', { name: /request a free 15-minute consultation/i })).toHaveAttribute('href', '#contact');
   expect(screen.getByRole('textbox', { name: /your message/i })).toHaveAccessibleDescription(/leave out medical or other sensitive details/i);
 });
